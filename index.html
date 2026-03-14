@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To-do-list</title>
+</head>
+<style>
+    * {
+        margin: 0;
+        padding: 0;
+    }
+    h1 {
+        text-align: center;
+        margin: 34px;
+
+    }
+
+    #add-item {
+       
+        margin: 4px;
+        padding: 11px 36px;
+        color: white;
+        /* background: #53c365; */
+        background-color: #3498db;
+        border: none;
+        font-weight: 500;
+        border-radius: 12px;
+        border: none;
+        position: relative;
+        cursor: pointer;
+    }
+
+    #add-item:hover {
+        background-color: #2ecc71;
+        /* changes to green on hover */
+    }
+   #todo-list{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+   }
+    
+  
+    ul li {
+        border: 1px solid black;
+        border-radius: 12px;
+        margin: 14px;
+        padding: 11px 34px;
+        font-weight: 500;
+        width: 30vw;
+        text-align: center;
+        list-style-type:none;
+       background-color: azure;
+    }
+
+</style>
+
+<body>
+    <header>
+        <h1>📝To-do-list</h1>
+        <div style="text-align: center;">
+            <button id="add-item">Add task</button>
+
+        </div>
+        <div id="todo-list">
+
+            <ul id="list">
+                <li>List-item 1</li>
+                <li>List-item 2</li>
+               
+            </ul>
+        </div>
+
+        <script src="script.js"></script>
+
+
+    </header>
+</body>
+
+</html>
